@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ryan's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">RYAN.</h2>
+
+            <button class="menu-toggle" id="menuToggle">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="profile-container">
+    <img src="logo.jpg" alt="My Profile" class="profile-picture">
+</div>
+
+<p class="welcome">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Ryan.</span></h1>
+        <h2>Future Web Developer</h2>
+        <p>Welcome to my personal portfolio website.</p>
+
+        <a href="#projects" class="btn">View My Projects</a>
+    </section>
+
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+            Hello! I'm Ryan, a student from aisat college dasma a passionate about technology,
+            programming, and web development and about to experience to make a game.
+        </p>
+    </section>
+
+    <section id="education" class="education">
+    <h2>Educational Background</h2>
+
+    <div class="education-container">
+
+        <!-- COLLEGE -->
+        <div class="education-card">
+            <img src="imagecollege-logo.png.jpg"
+                 alt="College Logo"
+                 class="school-logo">
+
+            <h3>College</h3>
+            <h4>Bachelor of Science in Computer Science</h4>
+            <p>Aisat College Dasma</p>
+            <p>Year: 2024 - Present</p>
+        </div>
+
+        <!-- SENIOR HIGH SCHOOL -->
+        <div class="education-card">
+            <img src="imagesenior-high-logo.png.jpg"
+                 alt="Senior High School Logo"
+                 class="school-logo">
+
+            <h3>Senior High School</h3>
+            <h4>Accountancy, Business and Management (ABM)</h4>
+            <p>Alejandro Firmeza Memorial National High School</p>
+            <p>Year: 2017 - 2023</p>
+        </div>
+
+    </div>
+</section>
+
+    </div>
+</section>
+</
+    </div>
+    </section>
+
+  <section id="skills" class="skills">
+    <h2>My Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill-card">
+            <h3>HTML</h3>
+            <p>Basic Web Structure</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS</h3>
+            <p>Web Design and Styling</p>
+        </div>
+    </div>
+</section>
+
+    <section id="projects" class="section">
+        <h2>My Projects</h2>
+
+<div class="project-container">
+
+<div class="project-card" onclick="openProject('project1.jpg', 'Logo Design')">
+    <h3>Project 1</h3>
+    <p>Click to view project</p>
+</div>
+
+<div class="project-card" onclick="openProject('project2.jpg', 'Graphic Design')">
+    <h3>Project 2</h3>
+    <p>Click to view project</p>
+</div>
+
+<div class="project-card" onclick="window.open('https://iguana-2znz40.my.canva.site/blue-and-white-minimalist-web-developer-presentation', '_blank')">
+    <h3>Project 3</h3>
+    <p>Click to view my Canva website</p>
+</div>
+
+</div>
+
+<div id="projectModal" class="modal">
+    <div class="modal-content">
+        <button class="close-btn" onclick="closeProject()">×</button>
+        <h2 id="projectTitle"></h2>
+        <img id="projectImage" src="" alt="Project Preview">
+    </div>
+</div>
+
+    </section>
+
+    <section id="contact" class="section">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm"
+          action="https://formspree.io/f/xzegpapw"
+          method="POST">
+
+        <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Your Name"
+            required>
+
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Your Email"
+            required>
+
+        <textarea
+            id="message"
+            name="message"
+            placeholder="Your Message"
+            required></textarea>
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+    </form>
+
+    <p id="formStatus"></p>
+</section>
+
+<section id="socials" class="socials">
+    <h2>Connect With Me</h2>
+    <p>Feel free to reach out through my social accounts!</p>
+
+    <div class="social-container">
+
+        <a href="https://www.facebook.com/share/1C7VfKd5tj/"
+           target="_blank" class="social-card">
+            <h3>Facebook</h3>
+            <p>Visit my Facebook</p>
+        </a>
+
+        <a href="https://discord.com/users/1386876962378616852"
+           target="_blank" class="social-card">
+            <h3>Discord</h3>
+            <p>Connect with me</p>
+        </a>
+
+        <a href="mailto:aisat.monrealryan248269@gmail.com"
+           class="social-card">
+            <h3>Email</h3>
+            <p>Send me an email</p>
+        </a>
+
+    </div>
+</section>
+
+    <footer>
+        <p>© 2026 Ryan's Portfolio. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
